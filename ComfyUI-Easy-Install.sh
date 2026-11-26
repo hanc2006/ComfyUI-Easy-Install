@@ -908,18 +908,18 @@ get_node https://github.com/rgthree/rgthree-comfy rgthree-comfy
 get_node https://github.com/MohammadAboulEla/ComfyUI-iTools comfyui-itools
 get_node https://github.com/city96/ComfyUI-GGUF ComfyUI-GGUF
 get_node https://github.com/gseth/ControlAltAI-Nodes controlaltai-nodes
-get_node https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch comfyui-inpaint-cropandstitch
+# get_node https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch comfyui-inpaint-cropandstitch
 get_node https://github.com/1038lab/ComfyUI-RMBG comfyui-rmbg
 get_node https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite comfyui-videohelpersuite
 get_node https://github.com/shiimizu/ComfyUI-TiledDiffusion ComfyUI-TiledDiffusion
 get_node https://github.com/kijai/ComfyUI-KJNodes comfyui-kjnodes
 get_node https://github.com/kijai/ComfyUI-WanVideoWrapper ComfyUI-WanVideoWrapper
-get_node https://github.com/1038lab/ComfyUI-QwenVL ComfyUI-QwenVL
-get_node https://github.com/flybirdxx/ComfyUI-Qwen-TTS qwen3-tts-comfyui
-get_node https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler seedvr2_videoupscaler
-get_node https://github.com/chflame163/ComfyUI_LayerStyle comfyui_layerstyle
-get_node https://github.com/kijai/ComfyUI-WanAnimatePreprocess ComfyUI-WanAnimatePreprocess
-get_node https://gitlab.com/pixaroma/ComfyUI-Pixaroma.git ComfyUI-Pixaroma
+# get_node https://github.com/1038lab/ComfyUI-QwenVL ComfyUI-QwenVL
+# get_node https://github.com/flybirdxx/ComfyUI-Qwen-TTS qwen3-tts-comfyui
+# get_node https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler seedvr2_videoupscaler
+# get_node https://github.com/chflame163/ComfyUI_LayerStyle comfyui_layerstyle
+# get_node https://github.com/kijai/ComfyUI-WanAnimatePreprocess ComfyUI-WanAnimatePreprocess
+# get_node https://gitlab.com/pixaroma/ComfyUI-Pixaroma.git ComfyUI-Pixaroma
 if [ "$(uname -s)" = "Darwin" ]; then
     echo -e "${YELLOW}Skipping comfyui-easy-sam3 on macOS (requires triton/CUDA).${RESET}"
 else
@@ -928,6 +928,12 @@ fi
 get_node https://github.com/kijai/ComfyUI-SCAIL-Pose ComfyUI-SCAIL-Pose
 get_node https://github.com/kijai/ComfyUI-MelBandRoFormer ComfyUI-MelBandRoFormer
 # get_node https://github.com/capitan01R/ComfyUI-Krea2T-Enhancer ComfyUI-Krea2T-Enhancer
+
+
+get_node https://github.com/ethanfel/ComfyUI-LoRA-Optimizer
+get_node https://github.com/ZenHG/ComfyUI-MOSS-Storyboard
+get_node https://github.com/EY4O/ComfyUI-Model-Librarian
+get_node https://github.com/Madiator2011Work/ComfyUI-RunpodDirect
 get_node https://github.com/lbouaraba/comfyui-krea2edit ComfyUI-Krea2Edit
 
 if [ ! -d "ComfyUI/custom_nodes/.disabled" ]; then
